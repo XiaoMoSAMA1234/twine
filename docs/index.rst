@@ -88,6 +88,14 @@ Using Twine
 
 4. Done!
 
+.. note::
+
+   The ``dist/*`` examples above upload every file in ``dist/``, including
+   distributions left over from earlier builds. Those files can be rejected as
+   duplicates while the current files are still uploaded. To avoid this, clean
+   ``dist/`` before building or pass only the files you intend to upload, for
+   example ``twine upload dist/myproject-1.0.1*``.
+
 .. _entering-credentials:
 
 .. note::
